@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subscription Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Підпишіться на нашу розсилку</h1>
+    <form id="subscribeForm">
+      <label for="email">Введіть свій Email:</label>
+      <input type="email" id="email" placeholder="you@example.com" required />
+      <button type="submit">Підписатися</button>
+      <p id="errorMsg" class="error"></p>
+    </form>
+
+    <!-- Діалог успішної підписки -->
+    <dialog id="successDialog">
+      <h2>✅ Підписка успішна!</h2>
+      <p id="successMessage"></p>
+      <button id="closeDialog">Закрити</button>
+    </dialog>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
